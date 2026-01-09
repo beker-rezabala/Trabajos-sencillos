@@ -1,0 +1,12 @@
+Calculadora Básica
+
+Calculadora simple desarrollada con HTML, CSS y JavaScript.
+
+Funcionalidades
+- Operaciones básicas
+- Interfaz sencilla
+- Uso en navegador
+
+Cómo usar
+1. Clona el repositorio
+2. Abre `index.html` en tu navegador

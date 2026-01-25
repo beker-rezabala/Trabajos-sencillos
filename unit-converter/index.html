@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Conversor de Unidades</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Conversor de Unidades 🔄</h1>
+
+    <input type="number" id="valueInput" placeholder="Ingresa un valor">
+
+    <select id="conversionType">
+      <option value="cToF">Celsius → Fahrenheit</option>
+      <option value="fToC">Fahrenheit → Celsius</option>
+      <option value="kmToMi">Kilómetros → Millas</option>
+      <option value="miToKm">Millas → Kilómetros</option>
+    </select>
+
+    <button id="convertBtn">Convertir</button>
+
+    <p id="result"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
